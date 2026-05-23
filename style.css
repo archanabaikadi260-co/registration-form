@@ -1,0 +1,46 @@
+body{
+    background: lightblue;
+}
+
+h1{
+    color: darkblue;
+    text-align: center;
+}
+
+body{
+    font-family: Arial;
+    background: lightblue;
+    text-align: center;
+}
+
+form{
+    background: #f5f5f5;
+    width: 400px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+label{
+    font-size: 18px;
+    font-weight: bold;
+}
+input,
+select{
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #999;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+
+button{
+    background: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+}
